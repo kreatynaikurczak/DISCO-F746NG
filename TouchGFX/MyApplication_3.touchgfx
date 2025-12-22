@@ -22,16 +22,6 @@
             "Released": "button_up_released.png"
           },
           {
-            "Type": "Button",
-            "Name": "buttonDown",
-            "X": 37,
-            "Y": 143,
-            "Width": 130,
-            "Height": 56,
-            "Pressed": "button_down_pressed.png",
-            "Released": "button_down_released.png"
-          },
-          {
             "Type": "Image",
             "Name": "textBackground",
             "X": 274,
@@ -60,6 +50,16 @@
               "BufferSize": 10
             },
             "WideTextAction": 3
+          },
+          {
+            "Type": "Button",
+            "Name": "buttonSettings_main1",
+            "X": 44,
+            "Y": 151,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "configuration.png",
+            "Released": "configuration.png"
           }
         ],
         "Interactions": [
@@ -78,11 +78,77 @@
             "InteractionName": "Down",
             "Trigger": {
               "Type": "TriggerClicked",
-              "TriggerComponent": "buttonDown"
+              "TriggerComponent": "buttonUp"
             },
             "Action": {
               "Type": "ActionCustom",
               "FunctionName": "buttonDownClicked"
+            }
+          },
+          {
+            "InteractionName": "toMain_2Screen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonSettings_main1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionCover",
+              "ScreenTransitionDirection": "North",
+              "ActionComponent": "main2"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "main2",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "background",
+            "Width": 480,
+            "Height": 272,
+            "RelativeFilename": "background_Screen2.png"
+          },
+          {
+            "Type": "Button",
+            "Name": "buttonSettings_main2",
+            "X": 67,
+            "Y": 52,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "configuration.png",
+            "Released": "configuration.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textClock",
+            "X": 91,
+            "Y": 136,
+            "Width": 368,
+            "Height": 96,
+            "TextId": "__SingleUse_AUNU",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 171,
+              "Green": 171,
+              "Blue": 171
+            },
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "toMainScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonSettings_main2"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionCover",
+              "ScreenTransitionDirection": "North",
+              "ActionComponent": "main"
             }
           }
         ]

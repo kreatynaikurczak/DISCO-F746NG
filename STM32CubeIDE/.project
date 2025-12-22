@@ -554,6 +554,16 @@
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/common/FrontendApplication.cpp</locationURI>
 		</link>
 		<link>
+			<name>Application/User/gui/main2Presenter.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/main2_screen/main2Presenter.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/gui/main2View.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/main2_screen/main2View.cpp</locationURI>
+		</link>
+		<link>
 			<name>Application/User/gui/mainPresenter.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/main_screen/mainPresenter.cpp</locationURI>
@@ -659,6 +669,11 @@
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/gui_generated/src/common/FrontendApplicationBase.cpp</locationURI>
 		</link>
 		<link>
+			<name>Application/User/generated/main2ViewBase.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/gui_generated/src/main2_screen/main2ViewBase.cpp</locationURI>
+		</link>
+		<link>
 			<name>Application/User/generated/mainViewBase.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/gui_generated/src/main_screen/mainViewBase.cpp</locationURI>
@@ -674,9 +689,49 @@
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/SVGDatabase.cpp</locationURI>
 		</link>
 		<link>
+			<name>Application/User/generated/image_Down_arrow.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_Down_arrow.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_Down_arrow_pressed.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_Down_arrow_pressed.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_Up_arrow.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_Up_arrow.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_Up_arrow_pressed.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_Up_arrow_pressed.cpp</locationURI>
+		</link>
+		<link>
 			<name>Application/User/generated/image_background.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_background.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_background_Screen1.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_background_Screen1.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_background_Screen2.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_background_Screen2.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_round.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_round.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_round_pressed.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_round_pressed.cpp</locationURI>
 		</link>
 		<link>
 			<name>Application/User/generated/image_button_down_disabled.cpp</name>
@@ -702,6 +757,11 @@
 			<name>Application/User/generated/image_button_up_released.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_button_up_released.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_configuration.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_configuration.cpp</locationURI>
 		</link>
 		<link>
 			<name>Application/User/generated/image_counter_box.cpp</name>

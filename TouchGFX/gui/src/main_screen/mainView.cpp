@@ -3,6 +3,7 @@
 
 
 mainView::mainView()
+	: counter(0)
 {
 
 }
